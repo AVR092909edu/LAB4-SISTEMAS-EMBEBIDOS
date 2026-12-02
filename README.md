@@ -79,24 +79,8 @@ LAB4_ENTREGA_FINAL/
 | `iniciar_broker.bat` | Muestra la IP del PC y lanza Mosquitto con la configuración de esta carpeta |
 | `mosquitto_lan.conf` | Escucha en el puerto 1883 en todas las interfaces y permite clientes sin usuario |
 
-## 4. Requisitos
 
-| Herramienta | Uso |
-| --- | --- |
-| VS Code + extensión **STM32Cube for VS Code** (incluye CMake, Ninja y ARM GCC) | Compilar el firmware del STM32 |
-| STM32CubeMX 6.18 (opcional) | Abrir o regenerar `LAB4_PROYECTO.ioc` |
-| STM32CubeProgrammer | Cargar `binario_stm32/LAB4_PROYECTO.hex` |
-| ST-Link (con puerto serie virtual) | Programación SWD y USART1 hacia el PC |
-| Arduino IDE 2 + núcleo **esp32 de Espressif 3.x** + biblioteca **PubSubClient** | Compilar y cargar el puente del ESP32-S3 |
-| Mosquitto 2.x para Windows (en el `PATH`) | Broker MQTT |
-| Terminal serie (Hercules u otro) y cliente MQTT (MQTTX o `mosquitto_pub`/`mosquitto_sub`) | Enviar comandos y ver respuestas |
-
-Hardware: Black Pill STM32F411CEU6, ESP32-S3, ST-Link, 5 LEDs con resistencias de 330 Ω, pulsador,
-servo SG90, adaptador de 9 V 1 A, regulador 7805 con disipador, condensadores de 0,33 µF, 0,1 µF y
-470–1000 µF.
-
-
-## 6. Pines, protocolo e interrupciones
+## 4. Pines, protocolo e interrupciones
 
 ### Conexiones
 

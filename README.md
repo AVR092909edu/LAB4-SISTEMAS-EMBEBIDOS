@@ -57,32 +57,6 @@ LAB4_ENTREGA_FINAL/
     └── broker_mqtt/         Lanzador y configuración del broker Mosquitto
 ```
 
-### firmware_stm32/
-
-| Archivo | Qué hace |
-| --- | --- |
-| `LAB4_PROYECTO.ioc` | Configuración de STM32CubeMX: pines, reloj, TIM2, TIM3, USART1/2 y prioridades NVIC |
-| `Core/Src/main.c` | Programa principal: arranque, lazo principal, interpretación de comandos y callbacks de interrupción |
-| `Core/Src/stm32f4xx_it.c` | Manejadores de interrupción (EXTI0, TIM2, USART1, USART2, SysTick) que llaman a la HAL |
-| `Core/Src/stm32f4xx_hal_msp.c` | Inicialización de bajo nivel: pines alternos de TIM3 y USART, prioridades NVIC |
-| `Core/Src/system_stm32f4xx.c` | Inicialización del sistema de reloj (CMSIS) |
-| `Core/Src/syscalls.c`, `sysmem.c` | Soporte mínimo de la biblioteca C (llamadas al sistema y memoria dinámica) |
-| `Core/Inc/main.h` | Nombres de pines (`LED1_Pin`, `BTN_Pin`, …) y prototipos |
-| `Core/Inc/stm32f4xx_hal_conf.h` | Módulos HAL habilitados y frecuencia del cristal (25 MHz) |
-| `Core/Inc/stm32f4xx_it.h` | Prototipos de los manejadores de interrupción |
-| `Core/librerias/servos.c/.h` | `SERVO_init()` y `SERVO_ANG()`: ángulo 0–180° → pulso 0,5–2,4 ms en TIM3_CH1 |
-| `Core/librerias/uart.c/.h` | `uartx_write()` y `uartx_write_text()`: envío de texto por un USART |
-| `Drivers/` | HAL de STM32F4 y CMSIS de ST (necesarios para compilar) |
-| `startup_stm32f411xe.s` | Código de arranque y tabla de vectores de interrupción |
-| `STM32F411xx_FLASH.ld` | Mapa de memoria (Flash y RAM) para el enlazador |
-| `CMakeLists.txt` | Proyecto CMake; compila automáticamente `Core/librerias` y genera `.hex` y `.bin` |
-| `CMakePresets.json` | Configuraciones `Debug` y `Release` (generador Ninja) |
-| `cmake/gcc-arm-none-eabi.cmake` | Compilador ARM GCC y opciones para Cortex-M4 |
-| `cmake/starm-clang.cmake` | Alternativa con el compilador Clang de ST (generado por CubeMX) |
-| `cmake/stm32cubemx/CMakeLists.txt` | Lista de fuentes y drivers generada por CubeMX |
-| `.mxproject` | Archivo interno de STM32CubeMX |
-| `.vscode/`, `.settings/`, `.clangd` | Configuración de VS Code y de la extensión STM32Cube |
-| `.gitignore` | Exclusiones generadas por la extensión STM32Cube |
 
 ### binario_stm32/
 

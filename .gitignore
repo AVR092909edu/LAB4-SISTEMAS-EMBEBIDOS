@@ -1,0 +1,28 @@
+# Credenciales WiFi del ESP32 (usar secretos_ejemplo.h como plantilla)
+secretos.h
+
+# Compilaciones intermedias (el binario final está en binario_stm32/)
+build/
+mx.scratch
+*.o
+*.obj
+*.d
+*.su
+*.elf
+*.map
+*.list
+
+# Python
+__pycache__/
+*.pyc
+
+# Registros y temporales
+*.log
+logs/
+*.tmp
+*.bak
+*~
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini

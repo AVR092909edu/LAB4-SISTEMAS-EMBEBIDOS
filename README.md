@@ -96,6 +96,4 @@ LAB4_ENTREGA_FINAL/
 | PA13 / PA14 | SWDIO / SWCLK | ST-Link |
 | PH0 / PH1 | Cristal HSE de 25 MHz | Cristal de la placa |
 
-Servo: rojo → 5 V del 7805 (entrada 9 V), café → GND. Electrolítico de 470–1000 µF junto al servo.
-GND común entre 7805, STM32, ESP32 y ST-Link. El ESP32 se alimenta por su USB.
 

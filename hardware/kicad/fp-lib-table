@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "LAB4") (type "KiCad") (uri "${KIPRJMOD}/LAB4.pretty") (options "") (descr "Huellas del Laboratorio 4"))
-)

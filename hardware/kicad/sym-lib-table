@@ -1,4 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "LAB4") (type "KiCad") (uri "${KIPRJMOD}/LAB4.kicad_sym") (options "") (descr "Simbolos del Laboratorio 4"))
-)

@@ -34,10 +34,3 @@ Project Backups/
 *.DO
 *.EDF
 *.sts
-
-# KiCad: respaldos, preferencias locales y bloqueos
-*-backups/
-_autosave-*
-*.kicad_prl
-fp-info-cache
-*.lck

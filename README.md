@@ -53,8 +53,11 @@ LAB4_ENTREGA_FINAL/
 ├── binario_stm32/           Binario final listo para cargar
 ├── firmware_esp32/
 │   └── puente_lab4/         Sketch de Arduino del puente MQTT ↔ UART
-└── pc/
-    └── broker_mqtt/         Lanzador y configuración del broker Mosquitto
+├── pc/
+│   └── broker_mqtt/         Lanzador y configuración del broker Mosquitto
+└── hardware/
+    ├── kicad/               Esquemático y PCB de una cara (KiCad)
+    └── salida/              Lista de materiales, netlist e imágenes de la placa
 ```
 
 ### firmware_stm32/
@@ -104,6 +107,12 @@ LAB4_ENTREGA_FINAL/
 | --- | --- |
 | `iniciar_broker.bat` | Muestra la IP del PC y lanza Mosquitto con la configuración de esta carpeta |
 | `mosquitto_lan.conf` | Escucha en el puerto 1883 en todas las interfaces y permite clientes sin usuario |
+
+### hardware/
+
+Esquemático y PCB de una sola cara (cobre abajo, para planchado) con la Black Pill y la ESP32-S3
+enchufadas, los cinco LEDs, el pulsador, el conector del servo, el conector del ST-Link y la fuente
+de 9 V con 7805. Detalles, reglas de diseño y cómo imprimir: [`hardware/README.md`](hardware/README.md).
 
 ## 4. Requisitos
 

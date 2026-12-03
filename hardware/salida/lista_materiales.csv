@@ -1,0 +1,22 @@
+cantidad;referencias;descripcion
+1;C1;Electrolitico 100 uF 25 V
+1;C2;Ceramico 330 nF
+1;C3;Ceramico 100 nF
+1;C4;Electrolitico 470 uF 16 V
+4;D1 D2 D3 D4;LED 5 mm rojo
+1;D5;LED 5 mm verde
+1;D6;Diodo 1N4007
+2;D7 D8;Diodo Schottky 1N5819
+4;H1 H2 H3 H4;Agujero M3 (tornillo + separador)
+1;J1;Bornera 2 tornillos paso 5,08 mm
+1;J2;Tira macho 1x3 (USART1 a ST-Link)
+1;J3;Tira macho 1x3 (servo SG90)
+5;R1 R2 R3 R4 R5;Resistencia 330 ohm 1/4 W
+1;SW1;Pulsador tactil 6x6 mm THT
+1;U1;Modulo WeAct Black Pill STM32F411CEU6 (en 2 tiras hembra 1x20)
+1;U2;Placa ESP32-S3 DevKit N16R8 (en 2 tiras hembra 1x22)
+1;U3;Regulador LM7805 TO-220 + disipador
+2;-;Tira hembra 1x20 paso 2,54 mm (zocalo Black Pill)
+2;-;Tira hembra 1x22 paso 2,54 mm (zocalo ESP32-S3)
+1;-;Adaptador 9 V 1 A
+1;-;Servo SG90
